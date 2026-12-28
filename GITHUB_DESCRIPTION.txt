@@ -1,0 +1,11 @@
+GITHUB ABOUT (<= 350 chars):
+Standalone AI-coding ruleset (Claude Code & Codex) for safe Infrastructure-as-Code changes (Terraform, Kubernetes, CI/CD) and read-only incident triage. Includes IaC safety guard, Terraform plan blast-radius parser, 3 skills, 2 agents, and safe cross-platform installer.
+
+DETAILED DESCRIPTION:
+An L1 -> L2 -> L3 -> L4 harness built for high-safety DevOps workflows, infrastructure changes, and production incident response. Ships with iac_safety_guard.py (catches risky CIDRs, unpinned GitHub Actions, and unsafe shell scripts), plan_blast_radius.py (parses Terraform JSON plans to flag destructive/critical replacements), ops_health_check.py, and canary_test.py. Features 1:1 Claude Code & Codex parity, 3 skills (iac-change-safety, incident-rca, rollout-and-postmortem), 2 agents (iac-reviewer, incident-triager), DEVOPS_IAC_INCIDENT_PLAYBOOK.md, and POSTMORTEM.template.md.
+
+TOPICS:
+claude-code, codex, devops, terraform, iac, incident-response, sre
+
+AUTHOR:
+AirMamba23 (https://github.com/AirMamba23)
